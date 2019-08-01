@@ -1,0 +1,2 @@
+# Soon to be updated
+## This repository is aimed at a better version of PyGeoIP in general and will improve performance for all users from beginners to advanced penetration testers. The documentation will be updated once when the full API is finished being updated and created in a manner that will work regardless of the NMAP API  itself.
